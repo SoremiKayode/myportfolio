@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soremi Kayode | AI & Software Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#050505',
+                            accent: '#06b6d4',
+                            purple: '#a855f7',
+                            glass: 'rgba(255, 255, 255, 0.03)',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                        mono: ['Roboto Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .text-gradient { background: linear-gradient(to right, #06b6d4, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+    </style>
+</head>
+<body class="bg-brand-dark text-gray-200 antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass px-6 py-4 flex justify-between items-center">
+        <div class="font-display font-black text-xl tracking-tighter text-white">SOREMI<span class="text-brand-accent">.</span></div>
+        <div class="hidden md:flex space-x-8 font-mono text-sm">
+            <a href="#home" class="hover:text-brand-accent transition">Home</a>
+            <a href="#about" class="hover:text-brand-accent transition">About</a>
+            <a href="#projects" class="hover:text-brand-accent transition">Projects</a>
+            <a href="#ai-lab" class="hover:text-brand-accent transition">AI Lab</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="font-display text-6xl md:text-8xl font-black mb-6 leading-none text-white">ENGINEERING <br><span class="text-gradient">EXCELLENCE.</span></h1>
+                <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-lg">Multi-disciplinary AI and Software Engineer bridging the gap between theoretical machine learning and production-ready architecture.</p>
+                <div class="flex gap-4">
+                    <button class="bg-brand-accent px-8 py-3 rounded-full font-bold text-black hover:scale-105 transition">View Projects</button>
+                    <button class="border border-white/20 px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">Get in Touch</button>
+                </div>
+            </div>
+            <div class="relative animate-float">
+                <img src='https://opal.google/board/blobs/dd108276-e077-4f8a-9439-1fe585337760' alt='Professional Portrait' class="rounded-3xl glass w-full shadow-2xl shadow-cyan-500/20">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="md:col-span-2 glass p-8 rounded-3xl">
+                <h2 class="font-display text-4xl font-bold mb-6">Vision & Leadership</h2>
+                <p class="text-gray-400 leading-relaxed mb-6">As the Founder/CEO of CodeIgnite Innovation Hub Ltd, my mission is to pioneer advanced AI integration while mentoring the next wave of engineers. I specialize in building complex systems—from computer vision pipelines to scalable SaaS platforms—that transform abstract data into actionable intelligence.</p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-4 bg-brand-glass rounded-xl border border-white/5">
+                        <span class="block text-brand-accent text-2xl font-bold">15+</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-500">Tech Stacks</span>
+                    </div>
+                    <div class="p-4 bg-brand-glass rounded-xl border border-white/5">
+                        <span class="block text-brand-purple text-2xl font-bold">50+</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-500">Projects Deployed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="glass p-8 rounded-3xl flex flex-col items-center justify-center">
+                <img src='https://opal.google/board/blobs/4a267087-4597-4068-9c98-058b854e278b' alt='Tech Infrastructure' class="rounded-2xl w-full h-64 object-cover mb-4">
+                <p class="text-sm text-center text-gray-500 font-mono">Infrastructure Overview</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-24 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-display text-5xl font-black mb-16 text-center">High Performance <span class="text-gradient">Platforms</span></h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="glass p-6 rounded-2xl group hover:border-brand-accent transition">
+                    <img src='https://opal.google/board/blobs/58f1dfbc-665e-4354-8d97-a2f94e57ea17' alt='WhatsApp Automation' class="w-full h-40 object-cover rounded-xl mb-4">
+                    <h3 class="font-bold text-xl mb-2">WhatsApp Business Auto</h3>
+                    <p class="text-sm text-gray-400">SaaS platform featuring AI-generated responses and real-time marketing analytics.</p>
+                </div>
+                <div class="glass p-6 rounded-2xl group hover:border-brand-purple transition">
+                    <img src='https://opal.google/board/blobs/cf862052-6563-425c-8ac7-9f11d2e3543d' alt='LMS System' class="w-full h-40 object-cover rounded-xl mb-4">
+                    <h3 class="font-bold text-xl mb-2">CodeIgnite LMS</h3>
+                    <p class="text-sm text-gray-400">Full-stack learning management system with secure authentication and automated certification.</p>
+                </div>
+                <div class="glass p-6 rounded-2xl group border-l-4 border-l-brand-accent">
+                    <h3 class="font-bold text-xl mb-2">AI Chat Assistant</h3>
+                    <p class="text-sm text-gray-400">Privacy-first, ChatGPT-style interface with local LLM integration and streaming responses using FastAPI & Ollama.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Lab -->
+    <section id="ai-lab" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto glass p-12 rounded-3xl">
+            <h2 class="font-display text-4xl font-bold mb-8 text-center text-brand-accent">Technical Frontiers</h2>
+            <div class="grid md:grid-cols-2 gap-8 font-mono text-sm">
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold tracking-widest uppercase text-xs">AI & Data Science</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• TensorFlow & PyTorch</li>
+                        <li>• Computer Vision (OpenCV)</li>
+                        <li>• DeepFace Recognition</li>
+                        <li>• Local LLM Architectures</li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold tracking-widest uppercase text-xs">Hardware/IoT</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Arduino & ESP32 Integration</li>
+                        <li>• Robotics (LEGO EV3)</li>
+                        <li>• Embedded Systems Logic</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
